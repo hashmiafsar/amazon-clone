@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <a class="brand" href="#">amazon.in</a>
+      <a class="yrclass" href="#">
+        Deliver To <br />
+        <i class="fa-solid fa-location-dot"></i> India
+      </a>
+
+      <form class="search" role="search" action="#" method="get">
+        <label for="search-input" class="visually-hidden">Search</label>
+
+        <select class="select_items">
+          <option value="all" selected>All</option>
+          <option value="beauty">Beauty</option>
+          <option value="toys">Toys</option>
+          <option value="home">Home</option>
+          <option value="freez">Freez</option>
+          <option value="mobile">Mobile</option>
+          <option value="electronics">Electronics</option>
+        </select>
+
+        <input
+          id="search-input"
+          class="search__input"
+          type="search"
+          name="q"
+          placeholder="Search amazon.in"
+          autocomplete="off"
+        />
+        <button class="search__button" type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#">Sign in <br />Account</a>
+          <a href="#">Return <br />& Orders</a>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i>cart</a>
+        </nav>
+      </form>
+    </header>
+
+    <div class="second_navbar">
+      <div class="listicon">
+        <i class="fa-solid fa-bars"></i>
+        <span>All</span>
+      </div>
+
+      <a href="#">Prime Video</a>
+      <a href="#">Customer Service</a>
+      <a href="#">Today's Deals</a>
+      <a href="#">Registry</a>
+      <a href="#">Gift Cards</a>
+      <a href="#">Sell</a>
+    </div>
+
+    <!-- <div class="second_navbar"> 
+      <div class="listicon"><i class="fa-solid fa-list">All </i></div>
+      <a href="#">Prime Video</a>
+      <a href="">Customer Service</a>
+      <a href="#">Today's Deals</a>
+      <a href="#">Registry</a>
+      <a href="#">Gift's Cards</a>
+      <a href="#">Sell</a>
+    </div> -->
+  </body>
+</html>
