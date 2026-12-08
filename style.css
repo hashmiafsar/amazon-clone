@@ -1,4 +1,3 @@
-/* ========== Design tokens ========== */
 :root {
   --nav-bg: #131921;
   --nav-text: #ffffff;
@@ -11,7 +10,80 @@
   --nav-height: 10px;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
+.oneitemwaladiv{
+  height: 400px;
+  width: 230px;
+  border-radius: 20px;
+  border: 2px solid white;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color:orangered;
+  display: inline-block;
+  background-image: url("imageone.jpg");
+  background-size: cover;
+}
 
+.twoitemwaladiv{
+  height: 400px;
+  width: 231px;
+  border-radius: 20px;
+  border: 2px solid white;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color:green;
+  display: inline-block;
+  background-image: url("imagefive.jpg");
+  background-size: cover;
+
+} 
+
+.threeitemwaladiv {
+  height: 400px;
+  width: 230px;
+  border-radius: 20px;
+  border: 2px solid white;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color:blue;
+  display: inline-block;
+  background-image: url("imagethree.jpg");
+  background-size: cover;
+}
+
+.fouritemwaladiv{
+  height: 400px;
+  width: 230px;
+  border-radius: 20px;
+  border: 2px solid white;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color:purple;
+  display: inline-block;
+  background-image: url("imagefour.jpg");
+  background-size: cover;
+}
+
+.fiveitemwaladiv{
+  height: 400px;
+  width: 231px;
+  border-radius: 20px;
+  border: 2px solid white;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-color:#111111;
+  display: inline-block;
+  background-image: url("imagetwo.jpg");
+  background-size: cover;
+}
+
+.textinsidediv{
+  position: absolute;
+  margin-top: 10px;
+  margin-left: 15px;
+  color: white;
+  font-size: 25px;
+  line-height: 50px;
+}
 /* ========== Reset ========== */
 *,
 *::before,
@@ -85,6 +157,20 @@ a {
   align-items: center;
 }
 
+.borderline{
+  background-color:#4C9B7E;
+  height: 311px;
+  width: 1206px;
+  border: 2px solid none;
+  position: relative;
+  top: 10px;
+  left: 10px;
+  border-radius: 10px;
+  color: #161D26;
+  font-size: 24px;
+  font-weight: 50px;
+}
+
 .select_items {
   flex: 0.01;
   width: 65px;
@@ -101,9 +187,7 @@ a {
   cursor: pointer;
 }
 
-.select_items:hover,
-.search__input:hover,
-.search__button:hover {
+.select_items:hover, .search__input:hover, .search__button:hover {
   border: 2px solid;
 }
 .search__input {
@@ -159,12 +243,11 @@ a {
   border-radius: var(--radius);
 }
 
-.nav-links a:hover,
-.yrclass:hover {
+.nav-links a:hover, .yrclass:hover {
   border-color: var(--nav-text);
   outline: 1px solid white;
   border: 2px solid black;
-  background-color: #ff6a33;
+  /* background-color: #ff6a33; */
   border-radius: 5px;
 }
 
@@ -172,8 +255,7 @@ a {
   border-color: var(--nav-text);
 }
 /* Keyboard focus visibility */
-a:focus-visible,
-button:focus-visible {
+a:focus-visible, button:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -208,11 +290,10 @@ button:focus-visible {
   border: 1px solid transparent;
 }
 
-.second_navbar a:hover,
-.listicon:hover {
+.second_navbar a:hover, .listicon:hover {
   outline: 1px solid white;
   border: 2px solid black;
-  background-color: #ff6a33;
+  /* background-color: #ff6a33; */
   border-radius: 5px;
 }
 
