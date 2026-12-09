@@ -148,6 +148,18 @@ a {
   border-radius: var(--radius);
 }
 
+.amazon_logo{
+  width: 120px;
+  height: 40px;
+  background-image: url("amazon_logo.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.amazon_logo:hover{
+  border: 2px solid white;
+  border-radius: 10px;
+}
 /* ========== Search ========== */
 .search {
   flex: 1; /* grows to fill available space */
@@ -187,8 +199,12 @@ a {
   cursor: pointer;
 }
 
-.select_items:hover, .search__input:hover, .search__button:hover {
-  border: 2px solid;
+.select_items:hover, .search__input:hover {
+  border: 2px solid orangered;
+}
+
+.search__button:hover {
+  border: 2px solid orangered;
 }
 .search__input {
   flex: 1;
@@ -220,10 +236,6 @@ a {
   transition: background-color 0.2s ease;
 }
 
-.search__button:hover {
-  background-color: var(--accent-hover);
-}
-
 /* ========== Links ========== */
 .nav-links {
   display: flex;
@@ -244,15 +256,13 @@ a {
 }
 
 .nav-links a:hover, .yrclass:hover {
-  border-color: var(--nav-text);
-  outline: 1px solid white;
-  border: 2px solid black;
-  /* background-color: #ff6a33; */
-  border-radius: 5px;
+  border: 2px solid white;
+  border-radius: 10px;
 }
 
 .brand:hover {
-  border-color: var(--nav-text);
+  border: 2px solid white;
+  border-radius: 5px;
 }
 /* Keyboard focus visibility */
 a:focus-visible, button:focus-visible {
@@ -291,10 +301,8 @@ a:focus-visible, button:focus-visible {
 }
 
 .second_navbar a:hover, .listicon:hover {
-  outline: 1px solid white;
-  border: 2px solid black;
-  /* background-color: #ff6a33; */
-  border-radius: 5px;
+  border: 2px solid white;
+  border-radius: 10px;
 }
 
 /* ========== Responsive ========== */
